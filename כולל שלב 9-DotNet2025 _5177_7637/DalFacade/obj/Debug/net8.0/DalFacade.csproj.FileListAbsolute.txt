@@ -1,0 +1,11 @@
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\bin\Debug\net8.0\DalFacade.deps.json
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\bin\Debug\net8.0\DalFacade.dll
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\bin\Debug\net8.0\DalFacade.pdb
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.GeneratedMSBuildEditorConfig.editorconfig
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.AssemblyInfoInputs.cache
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.AssemblyInfo.cs
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.csproj.CoreCompileInputs.cache
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.dll
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\refint\DalFacade.dll
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\DalFacade.pdb
+M:\c#.net project\DotNet2025 _5177_7637\DalFacade\obj\Debug\net8.0\ref\DalFacade.dll
