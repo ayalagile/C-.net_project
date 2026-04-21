@@ -1,86 +1,104 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "M:\\c#.net project\\DotNet2025 _5177_7637\\",
+  "WorkspaceRootPath": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\daltest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\daltest\\initialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\initialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalapi\\idal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\idal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalapi\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalapi\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalapi\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\do\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\do\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\do\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\do\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\daltest\\daltest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\daltest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalfacade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalfacade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dalfacade\\dalapi\\isale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\isale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\productimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\productimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\datasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\datasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\saleimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\saleimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\dallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dallist\\dallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\dallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\customerimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\customerimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\daltest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\dallist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\daltest\\initialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\initialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\daltest\\daltest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1DCA2650-0725-4C9D-B4D8-8EE53A35B822}|DalTest\\DalTest.csproj|solutionrelative:daltest\\daltest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82E9C20-F85F-4C7B-8E8A-FB69D277AD4D}|DalXML\\DalXML.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalxml\\dalxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82E9C20-F85F-4C7B-8E8A-FB69D277AD4D}|DalXML\\DalXML.csproj|solutionrelative:dalxml\\dalxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86812B16-7425-4746-B00B-A5155A48C00B}|xml{86812B16-7425-4746-B00B-A5155A48C00B}|M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\xml\\dal-config.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86812B16-7425-4746-B00B-A5155A48C00B}|xml{86812B16-7425-4746-B00B-A5155A48C00B}|solutionrelative:xml\\dal-config.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82E9C20-F85F-4C7B-8E8A-FB69D277AD4D}|DalXML\\DalXML.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalxml\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82E9C20-F85F-4C7B-8E8A-FB69D277AD4D}|DalXML\\DalXML.csproj|solutionrelative:dalxml\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dallist\\dallist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\dallist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\c#.net project\\dotnet2025 _5177_7637\\dallist\\dalexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dallist\\productimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\productimplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dallist\\datasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\datasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\SaleImplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\idal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\idal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\do\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\do\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\do\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\do\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\do\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalfacade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalfacade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dalfacade\\dalapi\\isale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C06485B-6694-4181-8918-A5AEFFF8D617}|DalFacade\\DalFacade.csproj|solutionrelative:dalfacade\\dalapi\\isale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|m:\\net\\c-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-dotnet2025 _5177_7637\\dallist\\dalexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E740D39-9BF3-441B-A0DC-86F4DD4EA491}|DalList\\DalList.csproj|solutionrelative:dallist\\dalexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\CustomerImplementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -90,77 +108,106 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "DalXML.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalXML\\DalXML.cs",
+              "RelativeDocumentMoniker": "DalXML\\DalXML.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalXML\\DalXML.cs",
+              "RelativeToolTip": "DalXML\\DalXML.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:32:04.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\Factory.cs",
+              "RelativeDocumentMoniker": "DalFacade\\DalApi\\Factory.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\Factory.cs",
+              "RelativeToolTip": "DalFacade\\DalApi\\Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:27:36.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Config.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\Config.cs",
+              "RelativeDocumentMoniker": "DalFacade\\DalApi\\Config.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\Config.cs",
+              "RelativeToolTip": "DalFacade\\DalApi\\Config.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:23:01.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dal-config.xml",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\xml\\dal-config.xml",
+              "RelativeDocumentMoniker": "xml\\dal-config.xml",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\xml\\dal-config.xml",
+              "RelativeToolTip": "xml\\dal-config.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-04-21T11:17:43.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Config.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalXML\\Config.cs",
+              "RelativeDocumentMoniker": "DalXML\\Config.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalXML\\Config.cs",
+              "RelativeToolTip": "DalXML\\Config.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:11:41.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Initialization.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\Initialization.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\Initialization.cs",
               "RelativeDocumentMoniker": "DalTest\\Initialization.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\Initialization.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\Initialization.cs",
               "RelativeToolTip": "DalTest\\Initialization.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCgAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-29T14:50:28.618Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\Program.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\Program.cs",
               "RelativeDocumentMoniker": "DalTest\\Program.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\Program.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\Program.cs",
               "RelativeToolTip": "DalTest\\Program.cs",
-              "ViewState": "AgIAANoAAAAAAAAAAAAAAMAAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAALYAAAAAAAAAAAAqwMwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-26T11:41:55.607Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ICustomer.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICustomer.cs",
-              "RelativeDocumentMoniker": "DalFacade\\DalApi\\ICustomer.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICustomer.cs",
-              "RelativeToolTip": "DalFacade\\DalApi\\ICustomer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T11:49:53.881Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Enums.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Enums.cs",
-              "RelativeDocumentMoniker": "DalFacade\\DO\\Enums.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Enums.cs",
-              "RelativeToolTip": "DalFacade\\DO\\Enums.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-29T15:10:59.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Product.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Product.cs",
-              "RelativeDocumentMoniker": "DalFacade\\DO\\Product.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Product.cs",
-              "RelativeToolTip": "DalFacade\\DO\\Product.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T12:27:29.971Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "Sale.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Sale.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Sale.cs",
               "RelativeDocumentMoniker": "DalFacade\\DO\\Sale.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Sale.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Sale.cs",
               "RelativeToolTip": "DalFacade\\DO\\Sale.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -168,23 +215,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 10,
               "Title": "ProductImplementation.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\ProductImplementation.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\ProductImplementation.cs",
               "RelativeDocumentMoniker": "DalList\\ProductImplementation.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\ProductImplementation.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\ProductImplementation.cs",
               "RelativeToolTip": "DalList\\ProductImplementation.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T12:31:49.51Z"
+              "WhenOpened": "2025-12-10T12:31:49.51Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 11,
               "Title": "DataSource.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DataSource.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DataSource.cs",
               "RelativeDocumentMoniker": "DalList\\DataSource.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DataSource.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DataSource.cs",
               "RelativeToolTip": "DalList\\DataSource.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -192,35 +240,84 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
+              "Title": "DalTest.csproj",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\DalTest.csproj",
+              "RelativeDocumentMoniker": "DalTest\\DalTest.csproj",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalTest\\DalTest.csproj",
+              "RelativeToolTip": "DalTest\\DalTest.csproj",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T12:05:47.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DalList.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalList.cs",
+              "RelativeDocumentMoniker": "DalList\\DalList.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalList.cs",
+              "RelativeToolTip": "DalList\\DalList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:53:29.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Product.cs",
+              "RelativeDocumentMoniker": "DalFacade\\DO\\Product.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Product.cs",
+              "RelativeToolTip": "DalFacade\\DO\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T12:27:29.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Enums.cs",
+              "RelativeDocumentMoniker": "DalFacade\\DO\\Enums.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Enums.cs",
+              "RelativeToolTip": "DalFacade\\DO\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:10:59.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICustomer.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICustomer.cs",
+              "RelativeDocumentMoniker": "DalFacade\\DalApi\\ICustomer.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICustomer.cs",
+              "RelativeToolTip": "DalFacade\\DalApi\\ICustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T11:49:53.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "SaleImplementation.cs",
               "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\SaleImplementation.cs",
-              "RelativeDocumentMoniker": "DalList\\SaleImplementation.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\c#.net project\\DotNet2025 _5177_7637\\DalList\\SaleImplementation.cs",
               "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\SaleImplementation.cs",
-              "RelativeToolTip": "DalList\\SaleImplementation.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAxAAAAAAAAAA==",
+              "RelativeToolTip": "..\\..\\..\\c#.net project\\DotNet2025 _5177_7637\\DalList\\SaleImplementation.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-10T12:31:29.099Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "DalList.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalList.cs",
-              "RelativeDocumentMoniker": "DalList\\DalList.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalList.cs",
-              "RelativeToolTip": "DalList\\DalList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T10:53:29.254Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "IDal.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\IDal.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\IDal.cs",
               "RelativeDocumentMoniker": "DalFacade\\DalApi\\IDal.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\IDal.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\IDal.cs",
               "RelativeToolTip": "DalFacade\\DalApi\\IDal.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -228,11 +325,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
+              "Title": "DalList.csproj",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalList.csproj",
+              "RelativeDocumentMoniker": "DalList\\DalList.csproj",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalList.csproj",
+              "RelativeToolTip": "DalList\\DalList.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T12:04:00.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "IProduct.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\IProduct.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\IProduct.cs",
               "RelativeDocumentMoniker": "DalFacade\\DalApi\\IProduct.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\IProduct.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\IProduct.cs",
               "RelativeToolTip": "DalFacade\\DalApi\\IProduct.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -240,11 +354,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 16,
               "Title": "ICrud.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICrud.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICrud.cs",
               "RelativeDocumentMoniker": "DalFacade\\DalApi\\ICrud.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICrud.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ICrud.cs",
               "RelativeToolTip": "DalFacade\\DalApi\\ICrud.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -252,11 +366,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "Customer.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Customer.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Customer.cs",
               "RelativeDocumentMoniker": "DalFacade\\DO\\Customer.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DO\\Customer.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DO\\Customer.cs",
               "RelativeToolTip": "DalFacade\\DO\\Customer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -264,47 +378,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 24,
               "Title": "CustomerImplementation.cs",
               "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\CustomerImplementation.cs",
-              "RelativeDocumentMoniker": "DalList\\CustomerImplementation.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\c#.net project\\DotNet2025 _5177_7637\\DalList\\CustomerImplementation.cs",
               "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\CustomerImplementation.cs",
-              "RelativeToolTip": "DalList\\CustomerImplementation.cs",
+              "RelativeToolTip": "..\\..\\..\\c#.net project\\DotNet2025 _5177_7637\\DalList\\CustomerImplementation.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAA1wDEAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-10T12:32:10.904Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "DalTest.csproj",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\DalTest.csproj",
-              "RelativeDocumentMoniker": "DalTest\\DalTest.csproj",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalTest\\DalTest.csproj",
-              "RelativeToolTip": "DalTest\\DalTest.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-26T12:05:47.04Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "DalList.csproj",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalList.csproj",
-              "RelativeDocumentMoniker": "DalList\\DalList.csproj",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalList.csproj",
-              "RelativeToolTip": "DalList\\DalList.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-26T12:04:00.046Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 22,
               "Title": "ISale.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ISale.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ISale.cs",
               "RelativeDocumentMoniker": "DalFacade\\DalApi\\ISale.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalApi\\ISale.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalApi\\ISale.cs",
               "RelativeToolTip": "DalFacade\\DalApi\\ISale.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -312,23 +402,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 21,
               "Title": "DalFacade.csproj",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalFacade.csproj",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalFacade.csproj",
               "RelativeDocumentMoniker": "DalFacade\\DalFacade.csproj",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalFacade\\DalFacade.csproj",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalFacade\\DalFacade.csproj",
               "RelativeToolTip": "DalFacade\\DalFacade.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-26T11:57:36.008Z"
+              "WhenOpened": "2025-11-26T11:57:36.008Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 23,
               "Title": "DalExeption.cs",
-              "DocumentMoniker": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalExeption.cs",
+              "DocumentMoniker": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalExeption.cs",
               "RelativeDocumentMoniker": "DalList\\DalExeption.cs",
-              "ToolTip": "M:\\c#.net project\\DotNet2025 _5177_7637\\DalList\\DalExeption.cs",
+              "ToolTip": "M:\\net\\C-.net_project\\\u05DB\u05D5\u05DC\u05DC \u05E9\u05DC\u05D1 9-DotNet2025 _5177_7637\\DalList\\DalExeption.cs",
               "RelativeToolTip": "DalList\\DalExeption.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

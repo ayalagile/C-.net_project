@@ -14,7 +14,7 @@ namespace DalTest
     
     internal class Program
     {
-        private static IDal s_dal = Dal.DalXML.Instance;
+        private static IDal s_dal = DalApi.Factory.Get;
 
         private static Customer AskCustomer()
         {
@@ -202,7 +202,7 @@ namespace DalTest
         {
             try
             {
-                Initialization.Initialize(s_dal);
+                Initialization.Initialize();
                 DoTheAction(ShowMainMenu(), ShowSubMenu());
             }
             catch(Exception ex) 

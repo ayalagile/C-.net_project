@@ -36,9 +36,9 @@ public static class Initialization
         s_dal.sale.Create(new Sale(0, 1004, 1, 860, true, DateTime.Now, new DateTime(2026, 6, 02)));
     }
 
-    public static void Initialize(IDal? d)
+    public static void Initialize()
     {
-        s_dal = d;
+        s_dal = DalApi.Factory.Get;
         CreatCustomer();
         CreatProduct();
         CreatSale();
